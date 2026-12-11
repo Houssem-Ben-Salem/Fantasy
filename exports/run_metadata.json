@@ -27,21 +27,21 @@
     }
   },
   "crosswalk_match_rate": {
-    "2024-25": 0.541,
-    "2025-26": 0.715
+    "2024-25": 0.539,
+    "2025-26": 0.713
   },
-  "current_season_players": 677,
-  "generated_at_utc": "2026-12-04T18:54:29.479095+00:00",
+  "current_season_players": 679,
+  "generated_at_utc": "2026-12-11T23:00:58.045467+00:00",
   "horizon": {
-    "end": 21,
+    "end": 22,
     "gameweeks": 8,
-    "start": 14
+    "start": 15
   },
   "note": "resolved_path explains the headline numbers. A 'mirror' run has a lower current_season_players and a higher crosswalk_match_rate than a 'live' run because the mirror's players_raw.csv is a periodic snapshot and a strict subset of the live player list. Both are correct; live is fresher.",
-  "projection_rows": 5416,
+  "projection_rows": 5432,
   "resolved_path": "live",
-  "run_created_at": "2026-12-04T18:54:21.028635+00:00",
-  "run_id": "proj-20261204T185421",
+  "run_created_at": "2026-12-11T23:00:47.111958+00:00",
+  "run_id": "proj-20261211T230047",
   "season": "2026-27",
   "source_paths": {
     "fixtures_2024-25": "github",
