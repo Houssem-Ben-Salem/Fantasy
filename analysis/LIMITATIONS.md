@@ -93,7 +93,7 @@ PuLP 4.0 (25 Sep) stopped bundling CBC. Locally, macOS 27 left PuLP's x86_64-onl
 unable to execute. Both fixed (`optimize._solve`, capped `requirements.txt`), and the
 fallback exposed `int(var.value())` truncating 0.9999999 to 0 — a 14-man "Optimal"
 squad. `transfer_plan` also paired its report in element-id order, printing a
-midfielder as swapped for a defender. See CLAUDE.md, Optimiser conventions.
+midfielder as swapped for a defender. See `.claude/rules/optimiser.md`.
 
 **2026-09-15: three defects fixed, each validated out-of-sample before shipping.**
 Numbers below §0 were produced before these fixes unless marked. Where a fix
